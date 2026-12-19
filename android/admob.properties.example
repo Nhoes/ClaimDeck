@@ -1,0 +1,4 @@
+# Copy to admob.properties (gitignored) and paste the Android app ID from
+# AdMob > Apps > Claim Deck > App settings. It contains a "~".
+# Ad unit IDs (with a "/") go in the ClaimInMe admin instead: Game > Android.
+admobApplicationId=ca-app-pub-0000000000000000~0000000000

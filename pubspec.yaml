@@ -1,0 +1,92 @@
+name: claim_deck
+description: "Claim Deck — daily Match Master rewards companion."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # Functional error handling
+  dartz: ^0.10.1
+
+  # DI
+  get_it: ^7.7.0
+
+  # Networking
+  dio: ^5.7.0
+  pretty_dio_logger: ^1.4.0
+  internet_connection_checker_plus: ^2.5.1
+
+  # Routing
+  go_router: ^14.6.1
+
+  # Persistence
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.4
+
+  # Device + app metadata
+  device_info_plus: ^10.1.2
+  package_info_plus: ^8.1.1
+
+  # UI / utilities
+  cached_network_image: ^3.4.1
+  flutter_cache_manager: ^3.4.1
+  intl: any
+  url_launcher: ^6.3.1
+  app_settings: ^5.2.0
+  in_app_review: ^2.0.9
+  share_plus: ^10.1.2
+  flutter_native_splash: ^2.4.7
+  flutter_local_notifications: ^21.0.0
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+  google_mobile_ads: ^8.0.0
+  firebase_core: ^4.10.0
+  firebase_messaging: ^16.3.0
+  in_app_update: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/app_icon.png
+
+flutter_native_splash:
+  color: "#1F2A6B"
+  image: assets/images/logo.png
+  android: true
+  ios: true
+  android_12:
+    image: assets/images/app_icon.png
+    color: "#1F2A6B"
+
+# Regenerate with: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: "assets/images/app_icon.png"
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  min_sdk_android: 23
+  adaptive_icon_background: "#1F2A6B"
+  adaptive_icon_foreground: "assets/images/app_icon_foreground.png"

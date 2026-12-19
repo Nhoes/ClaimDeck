@@ -1,0 +1,224 @@
+{
+  "@@locale": "en",
+  "appName": "Claim Deck",
+  "navHome": "Home",
+  "navHistory": "History",
+  "navSettings": "Settings",
+  "homeTitle": "Daily rewards",
+  "homeSubtitle": "Fresh {game} gifts, ready to claim",
+  "@homeSubtitle": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "featuredLabel": "TODAY'S TOP REWARD",
+  "statAvailable": "Available",
+  "statClaimed": "Claimed",
+  "statDrops": "Today's drops",
+  "latestRewards": "Latest rewards",
+  "seeAll": "See all",
+  "moreRewards": "More rewards",
+  "claimReward": "Claim reward",
+  "openAgain": "Open again",
+  "claiming": "Claiming…",
+  "claimed": "Claimed",
+  "expired": "Expired",
+  "badgeNew": "NEW",
+  "badgePopular": "POPULAR",
+  "viewsLabel": "Views",
+  "sharesLabel": "Shares",
+  "leftDaysHours": "{d}d {h}h left",
+  "@leftDaysHours": {
+    "placeholders": {
+      "d": {
+        "type": "int"
+      },
+      "h": {
+        "type": "int"
+      }
+    }
+  },
+  "leftHoursMinutes": "{h}h {m}m left",
+  "@leftHoursMinutes": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "leftMinutes": "{m}m left",
+  "@leftMinutes": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "justNow": "Just now",
+  "hoursAgo": "{h}h ago",
+  "@hoursAgo": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      }
+    }
+  },
+  "minutesAgo": "{m}m ago",
+  "@minutesAgo": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "rewardDetails": "Reward details",
+  "share": "Share",
+  "copyLink": "Copy link",
+  "linkCopied": "Link copied",
+  "shareMessage": "Grab this free {game} reward: {title}\n{link}\n\nFind more daily gifts with Claim Deck.",
+  "@shareMessage": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      },
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "claimSuccess": "Reward claimed! Opening {game}…",
+  "@claimSuccess": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "openLinkFailed": "Couldn't open the reward link.",
+  "rewardExpiredMessage": "This reward has expired. Check the latest rewards for new gifts.",
+  "howToClaimTitle": "How to claim",
+  "howToStep1": "Tap Claim reward.",
+  "howToStep2": "{game} opens and adds the gift to your account.",
+  "@howToStep2": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "howToStep3": "Gifts expire, so claim them early.",
+  "rateCardTitle": "Enjoying Claim Deck?",
+  "rateCardBody": "A quick rating helps us keep the rewards coming.",
+  "rateNow": "Rate now",
+  "infoType": "Type",
+  "infoAmount": "Amount",
+  "infoReleased": "Released",
+  "infoExpires": "Expires",
+  "historyTitle": "History",
+  "historyCount": "{count, plural, =0{No rewards claimed} =1{1 reward claimed} other{{count} rewards claimed}}",
+  "@historyCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmptyTitle": "No claimed rewards yet",
+  "historyEmptyBody": "Rewards you claim will show up here.",
+  "browseRewards": "Browse rewards",
+  "emptyRewardsTitle": "No rewards right now",
+  "emptyRewardsBody": "New gifts drop every day. Pull down to refresh.",
+  "errorTitle": "Something went wrong",
+  "errorNetwork": "No internet connection. Check your network and try again.",
+  "retry": "Try again",
+  "loadMoreFailed": "Couldn't load more rewards.",
+  "connectError": "We couldn't reach the server.",
+  "settingsTitle": "Settings",
+  "sectionGeneral": "General",
+  "sectionSupport": "Support",
+  "settingsItem": "Settings",
+  "settingsItemSubtitle": "Appearance, notifications, language, storage",
+  "moreApps": "More apps",
+  "moreAppsSubtitle": "Explore our other apps",
+  "checkUpdate": "Check for update",
+  "versionLabel": "Version {version} ({build})",
+  "@versionLabel": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "build": {
+        "type": "String"
+      }
+    }
+  },
+  "rateApp": "Rate this app",
+  "rateAppSubtitle": "Tell us what you think",
+  "privacyPolicy": "Privacy policy",
+  "privacyPolicySubtitle": "How we handle your data",
+  "disclaimer": "Claim Deck is an independent companion app. It is not affiliated with or endorsed by the makers of {game}.",
+  "@disclaimer": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "updateChecking": "Checking for updates…",
+  "updateNone": "You're on the latest version.",
+  "updateAvailableTitle": "Update available",
+  "updateAvailableBody": "A new version of Claim Deck is ready with fixes and improvements.",
+  "updateRequiredTitle": "Update required",
+  "updateRequiredBody": "This version is no longer supported. Please update to keep claiming rewards.",
+  "adPrivacy": "Ad privacy choices",
+  "adPrivacySubtitle": "Change how ads may use your data",
+  "adPrivacyFailed": "Couldn't open ad privacy choices. Please try again.",
+  "updateNow": "Update",
+  "later": "Later",
+  "updateCheckFailed": "Couldn't check for updates. Try again later.",
+  "linkUnavailable": "This link isn't available yet.",
+  "appSettingsTitle": "App settings",
+  "appearance": "Appearance",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "notifications": "Notifications",
+  "dailyReminder": "Daily reminder",
+  "dailyReminderSubtitle": "Get a nudge when it's time to claim",
+  "reminderTime": "Reminder time",
+  "systemNotificationSettings": "System notification settings",
+  "systemNotificationSettingsSubtitle": "Manage permissions in your device settings",
+  "notificationPermissionDenied": "Notifications are blocked. Enable them in system settings.",
+  "reminderTitle": "Your daily rewards are here 🎁",
+  "reminderBody": "New {game} gifts are waiting. Claim them before they expire!",
+  "@reminderBody": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "language": "Language",
+  "languageSystem": "System default",
+  "storage": "Storage",
+  "cacheSize": "Cached images and data",
+  "clearCache": "Clear cache",
+  "clearCacheConfirmTitle": "Clear cache?",
+  "clearCacheConfirmBody": "Downloaded images will be removed. They'll load again when needed.",
+  "cacheCleared": "Cache cleared",
+  "resetPreferences": "Reset preferences",
+  "resetPreferencesSubtitle": "Restore default appearance, language and reminders",
+  "resetConfirmBody": "This resets appearance, language and reminder settings on this device.",
+  "reset": "Reset",
+  "cancel": "Cancel",
+  "clear": "Clear",
+  "open": "Open"
+}
